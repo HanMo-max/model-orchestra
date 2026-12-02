@@ -14,14 +14,14 @@ codexhost harness inspect kimi-code
 codexhost harness inspect hermes
 ```
 
-> 提示：如果某自定义模型（例如部分 `hermes` 模型）在 `codexhost harness inspect` 中未返回 `supportedThinkingOptionIds`，派发时不要强行传 `--thinking`（否则会报 `INVALID_ARGUMENT`），应通过 CodexHost 的 delegation 默认偏好或对应客户端配置文件设置 `high`。
+> 提示：如果某自定义模型（例如部分 `hermes` 模型）在 `codexhost harness inspect` 中未返回 `supportedThinkingOptionIds`，派发时不要强行传 `--thinking`（否则会报 `INVALID_ARGUMENT`），应通过 CodexHost 的 delegation 默认偏好或对应客户端配置文件保持 `high`（严禁为控成本降档）。
 
 ## 2. 按端安装本仓库打包的 3 个 Skill
 
 建议**按职责分开安装**，避免子 Agent 重复加载主控编排文档：
 
 ```bash
-# 1) 主控工作流 Skill -> Antigravity / Gemini 主控端
+# 1) 主控工作流 Skill -> Antigravity / Gemini 主控端（默认 Neon + high）
 mkdir -p ~/.gemini/config/skills
 cp -R skills/model-orchestra ~/.gemini/config/skills/model-orchestra
 
@@ -35,7 +35,7 @@ cp -R skills/codex-orchestrator ~/.codex/skills/codex-orchestrator
 ```
 
 - 如需多客户端共享主控工作流，也可额外放到 `~/.agents/skills/model-orchestra`（注意检查各端 skill 命名冲突）。
-- 如需为 Gemini 主控本身配置模型升档（Gemini 4 Hydrogen → Argon → Carbon），可配合 `gemini-orchestrator` 使用。
+- Antigravity 主控默认按 `Neon (high)` 运行，如需配置主控端升档策略，可配合 `gemini-orchestrator` 使用。
 
 ## 3. 安全边界提醒
 

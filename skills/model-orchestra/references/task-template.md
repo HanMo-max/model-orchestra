@@ -3,13 +3,14 @@
 写任务单前必须先核实真实路径、符号与现状行号。并行多端开发时，按角色拆成独立文件（如 `task-auth-be.md`、`task-auth-fe.md`），并将共同的契约正文原样贴入两端文件。
 
 ```markdown
-# 任务：<短标题>（角色：<fe / be / research / review / batch>）
+# 任务：<短标题>（角色：<fe / be / research / cross-review / batch>）
 
 ## 1. 目标与唯一边界
 - **目标**：<一句话可验收成果>
 - **所属 Harness / 模型策略**：<例如 claude-code (opus, high)，内部子代理必须遵守 opus-orchestrator>
   <!-- 若为 codex：遵守 codex-orchestrator / chatgpt-task-crew -->
-  <!-- 若为 grok / kimi-code(只读) / hermes：明确是否只读及禁止扩展范围 -->
+  <!-- 若为 grok / kimi-code / hermes：保持 high 思考档位，严禁为控成本降档；明确是否只读及禁止扩展范围；kimi-code 不承接审查任务 -->
+  <!-- 若为 cross-review：仅限 claude-code（审后端）或 codex（审前端），只读返回问题编号与文件:行号证据，禁止改文件 -->
 
 ## 2. 已核实事实（先核实再动手）
 - `<path/to/file>:<line>` — <当前逻辑/现状>
@@ -26,7 +27,7 @@
 
 ## 4. 文件归属与禁止事项
 - **允许修改的文件 / 目录**：
-  - `<path/or/glob>`
+  - `<path/or/glob>`（只读调研或交叉审查填“无，只读”）
 - **严格禁止触碰（并行隔离）**：
   - 另一个会话正在修改 `<path>`，严禁触碰。
   - 主工作区既有未提交改动 `<path>` 不得回退或合并修改。（若适用）
