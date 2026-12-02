@@ -8,16 +8,16 @@
 
 ## 模型声部与分工矩阵
 
-| 声部 / 角色 | Harness | 默认官方模型 | 思考档位策略 | 核心职责 | 严禁事项 |
-| --- | --- | --- | --- | --- | --- |
-| **指挥（Lead）** | `antigravity` | **Neon** | **`high`（严禁为控成本降档）** | 核实事实、定前后端契约、拆任务单、异步接力、亲审 diff、合并提交、写文档正文 | 不承包大块实现；不吞海量原始日志；不降思考档位 |
-| **前端实现 & 后端审查** | `claude-code` | **Claude Opus 5.5**（遵循 `opus-orchestrator`） | 默认 `high`（**以 `opus-orchestrator` 为准**） | 1. 前端 UI 架构、交互状态、动效、测试与截图<br>2. **交叉审查 Codex 后端代码（只读）** | 不改后端/DB；不提交推送；不写过程叙述文档 |
-| **后端实现 & 前端审查** | `codex` | **GPT-6.2 Sol**（遵循 `codex-orchestrator`） | 默认 `high`（**以 `codex-orchestrator` 为准**） | 1. 后端 API 与领域逻辑、DB 迁移、并发与安全边界、后端测试<br>2. **交叉审查 Claude 前端代码（只读）** | 不改前端 UI；不提交推送；不加冗余防御分支 |
-| **外部情报** | `grok` | **Grok 4.7** | **`high`（严禁为控成本降档）** | 官方文档、最新 API/SDK 变更、业内方案对比与来源核实 | **严禁改文件**；不降思考档位；本地已知定位由主控自查 |
-| **长仓侦察 / 旁路开发** | `kimi-code` | **Kimi K3.1 Pro** | **`high`（严禁为控成本降档）** | 陌生大仓全貌测绘（只读）、无冲突中文业务模块分流 | **不承接审查任务**；不降思考档位；不替代高难交互或底层并发 |
-| **高速批处理与洗日志** | `hermes` | **DeepSeek V4.1 Flash** | **`high`（严禁为控成本降档）** | 按既定范式补样板代码/测试/Mock、跑测提取失败摘要、造数与冒烟脚本 | 不做架构/安全/产品决策；不降思考档位；**不写文档正文** |
+| 声部 / 角色 | Harness | 默认官方模型 | 思考档位策略 | 核心职责 |
+| --- | --- | --- | --- | --- |
+| **指挥（Lead）** | `antigravity` | **Neon** | `high` | 核实事实、定前后端契约、拆任务单、异步接力、亲审 diff、合并提交、写文档正文 |
+| **前端实现 & 后端审查** | `claude-code` | **Claude Opus 5.5**（遵循 `opus-orchestrator`） | 默认 `high`（以 `opus-orchestrator` 为准） | 1. 前端 UI 架构、交互状态、动效、测试与截图<br>2. 交叉审查 Codex 后端代码（只读） |
+| **后端实现 & 前端审查** | `codex` | **GPT-6.2 Sol**（遵循 `codex-orchestrator`） | 默认 `high`（以 `codex-orchestrator` 为准） | 1. 后端 API 与领域逻辑、DB 迁移、并发与安全边界、后端测试<br>2. 交叉审查 Claude 前端代码（只读） |
+| **外部情报** | `grok` | **Grok 4.7** | `high` | 外部官方文档、最新 API/SDK 变更、业内方案对比与来源核实（只读） |
+| **长仓侦察 / 旁路开发** | `kimi-code` | **Kimi K3.1 Pro** | `high` | 陌生大仓全貌测绘（只读）、无冲突中文业务模块分流（不做审查） |
+| **高速批处理与洗日志** | `hermes` | **DeepSeek V4.1 Flash** | `high` | 按既定范式补样板代码/测试/Mock、跑测提取失败摘要、造数与冒烟脚本（不写文档正文） |
 
-> **思考强度铁律**：全局默认思考强度为 `high`，**不允许为了控制成本而降低思考程度**。**仅 Codex（`codex-orchestrator`）与 Claude（`opus-orchestrator`）可在符合各自模型分工 skill 条件时按 skill 规则调整档位。**
+> 所有模型默认思考强度为 `high`；仅 Claude（`opus-orchestrator`）与 Codex（`codex-orchestrator`）按各自模型分工 Skill 规则调整档位。
 
 ## 8 步闭环工作流
 
@@ -45,6 +45,7 @@ skills/
     SKILL.md
 docs/
   installation.md                 分端安装、模型 ID 探测与验证说明
+  workflow-diagram.svg            多模型分工流程图（纯矢量 SVG）
 examples/
   delegation.md                   多模型协同完整示例
 scripts/
@@ -60,6 +61,6 @@ scripts/
 
 ```text
 使用 model-orchestra。先核实现状并锁定前后端契约，再按角色拆分任务单派发执行；
-所有模型默认 high 且不为控成本降档（仅 Claude / Codex 按各自模型分工 skill 调整）。
+所有模型默认 high（Claude / Codex 按各自模型分工 skill 调整）。
 完成后由 Claude 与 Codex 交叉只读审查，再由你亲自审 diff 并验收集成。
 ```

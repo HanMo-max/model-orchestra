@@ -15,21 +15,21 @@ description: >
 
 ## 全局思考强度与模型分工优先级
 
-1. **全局默认思考强度为 `high`，禁止为控成本降档**：所有模型默认使用 `high`，**严禁为了控制成本而降低思考程度**（例如不得将 Antigravity、Grok、Kimi Code、Hermes 降为 `low` / `medium`）。
-2. **唯一例外（以分工 Skill 为准）**：仅当任务交给 **Claude Code**（遵循 `opus-orchestrator`）或 **Codex**（遵循 `codex-orchestrator`）并严格满足对应 skill 的分工准入条件时，按各自 skill 的模型与推理档位执行。
-3. **派发与内控双重生效**：外层选型由主控按本 skill + Claude/Codex 分工 skill 决定；内层要求 Claude Code / Codex 在必要时派生子代理也必须遵守各自的分工 skill，禁止无脑全开高阶子代理。
+1. **全局默认思考强度为 `high`**：通过 `codexhost delegate start` 派发任意 harness 时，默认使用 `high`（或在对应 delegation 配置已为 `high` 时保持 `high`）。
+2. **分工 Skill 调整规则**：仅当任务交给 **Claude Code**（遵循 `opus-orchestrator`）或 **Codex**（遵循 `codex-orchestrator`）并满足对应 skill 的分工条件时，按各自 skill 的模型与推理档位执行。
+3. **派发与内控双重生效**：外层选型由主控按本 skill + Claude/Codex 分工 skill 决定；内层要求 Claude Code / Codex 在必要时派生子代理也必须遵守各自的分工 skill，避免无脑全开高阶子代理。
 
 ## 角色矩阵与路由边界
 
-| 角色 | Harness / 入口 | 默认官方模型与思考档位 | 核心职责 | 严禁事项 |
-| --- | --- | --- | --- | --- |
-| **用户** | 当前对话 | — | 方向拍板、A/B 取舍、交互文案定稿、推送授权 | 不需要读实现细节代码 |
-| **主控（Lead）** | `antigravity` | **Neon** (`high`)；复杂疑难按 `gemini-orchestrator` 升级 | 核实事实、定前后端契约、写任务单、派发与接力、亲审 diff、合并提交、**亲写所有文档/Skill/变更记录** | 不承包大块实现；不把大型外部资料/长日志塞进主上下文；**不降思考档位控成本** |
-| **前端主攻 & 后端审查** | `claude-code` | **Claude Opus 5.5** (`high`)；遵循 `opus-orchestrator`（可按 skill 调至 **Claude Sonnet 5.5** / **Claude Haiku 5.5** 或 **Claude Fable 5.2**） | 1. 前端 UI 架构、组件/样式/动效、状态管理、前端测试与截图<br>2. **交叉审查 Codex 写的后端代码**（只读） | 不改后端/DB；不提交推送；不启停用户服务；不写过程叙述式文档 |
-| **后端主攻 & 前端审查** | `codex` | **GPT-6.2 Sol** (`high`)；遵循 `codex-orchestrator`（可按 skill 调至 **GPT-6.2 Astra** / Fast 变体或 `xhigh`/`max`） | 1. 后端 API/领域逻辑、DB 迁移、并发与安全边界、后端测试<br>2. **交叉审查 Claude 写的前端代码**（只读） | 不改前端 UI；不提交推送；不启停用户服务；不加冗余防御分支 |
-| **外部只读调研** | `grok` | **Grok 4.7** (`high`) | 外部官方文档、最新 API/SDK 行为、业内方案对比、跨来源交叉查证 | **严禁改任何文件**；**不降思考档位**；本地已知符号/单文件定位主控自查，不派 Grok |
-| **长上下文 / 旁路开发** | `kimi-code` | **Kimi K3.1 Pro** (`high`) | 1. 陌生大仓全貌与调用链梳理（只读）<br>2. 与主线零冲突的中文复杂表单/管理后台/常规 CRUD 分流 | **不包含审查任务（严禁派 Kimi 做 Cross-Review）**；**不降思考档位**；不做极致视觉动效或高难并发；不写最终对外文档 |
-| **高速批处理与跑测洗日志** | `hermes` | **DeepSeek V4.1 Flash**（保持 `high`） | 1. 按既定范式批量补全样板代码/重复单测/Mock 数据<br>2. 跑测试并把长篇报错/stack trace 洗成 `文件:行号` 摘要<br>3. 写一次性造数/冒烟/扫描脚本 | **不降思考档位控成本**；不做架构或产品取舍；不做鉴权/计费/迁移；**不写文档正文** |
+| 角色 | Harness / 入口 | 默认官方模型与思考档位 | 核心职责 |
+| --- | --- | --- | --- |
+| **用户** | 当前对话 | — | 方向拍板、A/B 取舍、交互文案定稿、推送授权 |
+| **主控（Lead）** | `antigravity` | **Neon** (`high`)；复杂疑难按 `gemini-orchestrator` 升级 | 核实事实、定前后端契约、写任务单、派发与接力、亲审 diff、合并提交、**亲写所有文档/Skill/变更记录** |
+| **前端主攻 & 后端审查** | `claude-code` | **Claude Opus 5.5** (`high`)；遵循 `opus-orchestrator`（可按 skill 调至 **Claude Sonnet 5.5** / **Claude Haiku 5.5** 或 **Claude Fable 5.2**） | 1. 前端 UI 架构、组件/样式/动效、状态管理、前端测试与截图<br>2. **交叉审查 Codex 写的后端代码**（只读，不改后端/DB、不提交推送） |
+| **后端主攻 & 前端审查** | `codex` | **GPT-6.2 Sol** (`high`)；遵循 `codex-orchestrator`（可按 skill 调至 **GPT-6.2 Astra** / Fast 变体或 `xhigh`/`max`） | 1. 后端 API/领域逻辑、DB 迁移、并发与安全边界、后端测试<br>2. **交叉审查 Claude 写的前端代码**（只读，不改前端 UI、不提交推送） |
+| **外部只读调研** | `grok` | **Grok 4.7** (`high`) | 外部官方文档、最新 API/SDK 行为、业内方案对比、跨来源交叉查证（只读不改文件；本地已知定位主控自查） |
+| **长上下文 / 旁路开发** | `kimi-code` | **Kimi K3.1 Pro** (`high`) | 1. 陌生大仓全貌与调用链梳理（只读）<br>2. 与主线零冲突的中文复杂表单/管理后台/常规 CRUD 分流（**不包含审查任务**） |
+| **高速批处理与跑测洗日志** | `hermes` | **DeepSeek V4.1 Flash** (`high`) | 1. 按既定范式批量补全样板代码/重复单测/Mock 数据<br>2. 跑测试并把长篇报错/stack trace 洗成 `文件:行号` 摘要<br>3. 写一次性造数/冒烟/扫描脚本（**不写文档正文**） |
 
 ## 10 秒分诊：什么时候不派、派给谁
 

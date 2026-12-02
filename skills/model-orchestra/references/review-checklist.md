@@ -7,7 +7,7 @@
    - **前端（Claude Code 写）→ Codex 审查**：核对前端请求 URL/Method、Payload/Response 字段、空值与错误码处理、状态竞态及未授权多余抽象。
    - **后端（Codex 写）→ Claude Code 审查**：核对后端接口是否严格对齐共享契约、安全与信任边界（鉴权/租户隔离/不可信输入）、异常返回格式及测试有效性。
    - 若有 Kimi Code 旁路模块或 Hermes 批处理产物，按前端/后端归属交给对侧交叉审查。
-2. **审查推理强度**：按 `codex-orchestrator` 与 `opus-orchestrator` 分级执行（关键/高风险变更保持 `high`，不得无故在任务分工外为省成本降档）。
+2. **审查推理强度**：按 `codex-orchestrator` 与 `opus-orchestrator` 分级执行（关键/高风险变更保持 `high`）。
 3. **闭环方式**：审查方只返回问题编号 + `文件:行号` + 复现证据；主控核对后将确认问题发回原实现 Thread（`thread send`）窄范围修复，改完再核验。
 
 ## 二、主控亲审 diff 与实现质量

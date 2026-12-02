@@ -14,7 +14,7 @@ codexhost harness inspect kimi-code
 codexhost harness inspect hermes
 ```
 
-> 提示：如果某自定义模型（例如部分 `hermes` 模型）在 `codexhost harness inspect` 中未返回 `supportedThinkingOptionIds`，派发时不要强行传 `--thinking`（否则会报 `INVALID_ARGUMENT`），应通过 CodexHost 的 delegation 默认偏好或对应客户端配置文件保持 `high`（严禁为控成本降档）。
+> 提示：如果某自定义模型（例如部分 `hermes` 模型）在 `codexhost harness inspect` 中未返回 `supportedThinkingOptionIds`，派发时不要强行传 `--thinking`（否则会报 `INVALID_ARGUMENT`），应通过 CodexHost 的 delegation 默认偏好或对应客户端配置文件保持 `high`。
 
 ## 2. 按端安装本仓库打包的 3 个 Skill
 

@@ -9,7 +9,7 @@
 - **目标**：<一句话可验收成果>
 - **所属 Harness / 模型策略**：<例如 claude-code (opus, high)，内部子代理必须遵守 opus-orchestrator>
   <!-- 若为 codex：遵守 codex-orchestrator / chatgpt-task-crew -->
-  <!-- 若为 grok / kimi-code / hermes：保持 high 思考档位，严禁为控成本降档；明确是否只读及禁止扩展范围；kimi-code 不承接审查任务 -->
+  <!-- 若为 grok / kimi-code / hermes：保持 high 思考档位；明确是否只读及禁止扩展范围；kimi-code 不承接审查任务 -->
   <!-- 若为 cross-review：仅限 claude-code（审后端）或 codex（审前端），只读返回问题编号与文件:行号证据，禁止改文件 -->
 
 ## 2. 已核实事实（先核实再动手）
