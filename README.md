@@ -2,6 +2,8 @@
 
 **多模型协作交响编排工作流**：由主导 Agent（Antigravity 默认 **Neon**）负责核实事实、冻结前后端契约、拆写任务单、异步调度与亲审集成；前端与后端由 **Claude Code** 与 **Codex** 分工实现并在终审阶段双向交叉审查，用户只做关键取舍。
 
+![Model Orchestra 分工流程图](docs/workflow-diagram.svg)
+
 本仓库打包了主控工作流 skill 与前后端配套的模型分工 skill（`model-orchestra` + `opus-orchestrator` + `codex-orchestrator`），基于 [CodexHost](https://github.com/HanMo-max/codex-host) 的跨 Harness 委派与 Thread 管理能力构建，可与同系列的 [Claude Task Crew](https://github.com/HanMo-max/claude-task-crew) 和 [ChatGPT Task Crew](https://github.com/HanMo-max/chatgpt-task-crew) 协同使用。
 
 ## 模型声部与分工矩阵

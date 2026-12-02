@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="620" viewBox="0 0 1320 620" fill="none">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+
+    <!-- Branch stroke gradients (matching reference blue flow feel) -->
+    <linearGradient id="flow-top" x1="270" y1="320" x2="324" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E4E4E7"/>
+      <stop offset="0.35" stop-color="#93C5FD"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="flow-mid-top" x1="270" y1="320" x2="324" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="flow-center" x1="270" y1="320" x2="324" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#93C5FD"/>
+    </linearGradient>
+    <linearGradient id="flow-mid-bot" x1="270" y1="320" x2="324" y2="424" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60A5FA"/>
+      <stop offset="0.72" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#E4E4E7"/>
+    </linearGradient>
+    <linearGradient id="flow-bot" x1="270" y1="320" x2="324" y2="528" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#93C5FD"/>
+      <stop offset="0.55" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#E4E4E7"/>
+    </linearGradient>
+
+    <!-- Official Antigravity icon defs -->
+    <clipPath id="ag-clip">
+      <path d="M144.248 149.062C151.748 154.688 162.998 150.938 152.685 140.625C121.748 110.625 128.31 28.125 89.8727 28.125C51.4352 28.125 57.9977 110.625 27.0602 140.625C15.8102 151.875 27.9977 154.688 35.4977 149.062C64.5602 129.375 62.6852 94.6875 89.8727 94.6875C117.06 94.6875 115.185 129.375 144.248 149.062Z"/>
+    </clipPath>
+    <radialGradient id="ag-green" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(55 64) rotate(56) scale(56 48)">
+      <stop offset="0" stop-color="#19B95C"/>
+      <stop offset="0.56" stop-color="#19B95C" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#19B95C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ag-red" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(116 46) rotate(32) scale(54 46)">
+      <stop offset="0" stop-color="#F14336"/>
+      <stop offset="0.55" stop-color="#F14336" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#F14336" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ag-yellow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(77 35) rotate(12) scale(36 30)">
+      <stop offset="0" stop-color="#F6B81A" stop-opacity="0.9"/>
+      <stop offset="0.55" stop-color="#F6B81A" stop-opacity="0.58"/>
+      <stop offset="1" stop-color="#F6B81A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ag-blue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(90 120) scale(74 56)">
+      <stop offset="0" stop-color="#3186FF"/>
+      <stop offset="0.62" stop-color="#3186FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#3186FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Official Codex badge defs -->
+    <linearGradient id="codex-badge-s" x2="0" y2="100%">
+      <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+      <stop offset="1" stop-opacity=".1"/>
+    </linearGradient>
+    <clipPath id="codex-badge-r">
+      <rect width="20" height="20" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Clean white background -->
+  <rect width="1320" height="620" rx="16" fill="#FFFFFF"/>
+
+  <!-- Column headers -->
+  <text x="36" y="46" class="sans" font-size="14" font-weight="500" fill="#71717A">发起 · 主控</text>
+  <text x="342" y="46" class="sans" font-size="14" font-weight="500" fill="#71717A">独立会话 · 分声部并行执行</text>
+  <text x="978" y="46" class="sans" font-size="14" font-weight="500" fill="#71717A">回流 · 交叉审查与集成</text>
+
+  <!-- Left Lead Session: Antigravity (Neon) -->
+  <g>
+    <svg x="36" y="294" width="32" height="32" viewBox="18 18 144 144" fill="none">
+      <g clip-path="url(#ag-clip)">
+        <rect x="18" y="18" width="144" height="144" fill="#3186FF"/>
+        <rect x="18" y="18" width="144" height="144" fill="url(#ag-green)"/>
+        <rect x="18" y="18" width="144" height="144" fill="url(#ag-red)"/>
+        <rect x="18" y="18" width="144" height="144" fill="url(#ag-yellow)"/>
+        <rect x="18" y="18" width="144" height="144" fill="url(#ag-blue)"/>
+      </g>
+    </svg>
+    <text x="78" y="317" class="sans" font-size="20" font-weight="600" fill="#09090B">主会话 · Neon</text>
+    <text x="36" y="348" class="sans" font-size="13.5" fill="#71717A"># 锁契约 · 派发 · 禁止为控成本降档</text>
+  </g>
+
+  <!-- Left branch curves (from x=270, y=320 to x=324, row_y) -->
+  <g>
+    <path d="M 270 320 C 298 320 298 112 324 112" stroke="url(#flow-top)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 270 320 C 298 320 298 216 324 216" stroke="url(#flow-mid-top)" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M 270 320 C 298 320 298 320 324 320" stroke="url(#flow-center)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 270 320 C 298 320 298 424 324 424" stroke="url(#flow-mid-bot)" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 270 320 C 298 320 298 528 324 528" stroke="url(#flow-bot)" stroke-width="2.2" stroke-linecap="round"/>
+
+    <!-- Origin hub dot -->
+    <circle cx="270" cy="320" r="13" fill="#3B82F6" fill-opacity="0.16"/>
+    <circle cx="270" cy="320" r="6.5" fill="#1D4ED8"/>
+
+    <!-- Travelling pulse dots along exact cubic Bezier coordinates B(t) -->
+    <circle cx="311.1" cy="133.6" r="9" fill="#3B82F6" fill-opacity="0.18"/>
+    <circle cx="311.1" cy="133.6" r="4" fill="#1D4ED8"/>
+
+    <circle cx="308.5" cy="232.3" r="9" fill="#3B82F6" fill-opacity="0.18"/>
+    <circle cx="308.5" cy="232.3" r="4" fill="#1D4ED8"/>
+
+    <circle cx="301.3" cy="320.0" r="8" fill="#3B82F6" fill-opacity="0.14"/>
+    <circle cx="301.3" cy="320.0" r="3.5" fill="#2563EB"/>
+
+    <circle cx="302.7" cy="390.4" r="8" fill="#3B82F6" fill-opacity="0.14"/>
+    <circle cx="302.7" cy="390.4" r="3.5" fill="#2563EB"/>
+
+    <circle cx="299.8" cy="439.6" r="8" fill="#3B82F6" fill-opacity="0.14"/>
+    <circle cx="299.8" cy="439.6" r="3.5" fill="#2563EB"/>
+
+    <!-- Left entry hollow nodes -->
+    <circle cx="324" cy="112" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+    <circle cx="324" cy="216" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+    <circle cx="324" cy="320" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+    <circle cx="324" cy="424" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+    <circle cx="324" cy="528" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+  </g>
+
+  <!-- Right convergence curves (from x=862, row_y to x=936, y=320) -->
+  <g>
+    <path d="M 862 112 C 902 112 902 320 936 320" stroke="#E4E4E7" stroke-width="1.5"/>
+    <path d="M 862 216 C 902 216 902 320 936 320" stroke="#E4E4E7" stroke-width="1.5"/>
+    <path d="M 862 320 C 902 320 902 320 936 320" stroke="#E4E4E7" stroke-width="1.5"/>
+    <path d="M 862 424 C 902 424 902 320 936 320" stroke="#E4E4E7" stroke-width="1.5"/>
+    <path d="M 862 528 C 902 528 902 320 936 320" stroke="#E4E4E7" stroke-width="1.5"/>
+
+    <!-- Right exit hollow nodes -->
+    <circle cx="862" cy="112" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+    <circle cx="862" cy="216" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+    <circle cx="862" cy="320" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+    <circle cx="862" cy="424" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+    <circle cx="862" cy="528" r="4.5" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.5"/>
+
+    <!-- Convergence hub node -->
+    <circle cx="936" cy="320" r="6" fill="#FFFFFF" stroke="#D4D4D8" stroke-width="1.6"/>
+  </g>
+
+  <!-- Row Dividers in Middle Column -->
+  <g stroke="#F0F0F2" stroke-width="1">
+    <line x1="342" y1="164" x2="844" y2="164"/>
+    <line x1="342" y1="268" x2="844" y2="268"/>
+    <line x1="342" y1="372" x2="844" y2="372"/>
+    <line x1="342" y1="476" x2="844" y2="476"/>
+  </g>
+
+  <!-- ROW 1: Claude Code (y=112) -->
+  <g>
+    <circle cx="368" cy="112" r="23" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <circle cx="368" cy="89" r="2.5" fill="#2563EB"/>
+    <!-- Official Claude Code SVG -->
+    <svg x="355" y="99" width="26" height="26" viewBox="-0.75 -0.75 25.5 25.5">
+      <path fill="#D97757" fill-rule="nonzero" d="M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z"/>
+    </svg>
+    <circle cx="408" cy="100" r="4" fill="#D97757"/>
+    <text x="420" y="106" class="sans" font-size="16" font-weight="600" fill="#09090B">Claude Code</text>
+    <text x="404" y="130" class="sans" font-size="13.5" fill="#52525B">前端 UI · 交互 · 审查后端</text>
+    <text x="842" y="105" text-anchor="end" class="mono" font-size="12.5" fill="#52525B">Claude Opus 5.5 · high</text>
+    <text x="842" y="130" text-anchor="end" class="sans" font-size="12.5" fill="#71717A">按 opus-orchestrator 分级</text>
+  </g>
+
+  <!-- ROW 2: Codex (y=216) -->
+  <g>
+    <circle cx="368" cy="216" r="23" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <circle cx="368" cy="193" r="2.5" fill="#2563EB"/>
+    <!-- Official OpenAI / Codex SVG -->
+    <svg x="355" y="203" width="26" height="26" viewBox="0 0 20 20">
+      <g clip-path="url(#codex-badge-r)">
+        <rect width="20" height="20" fill="#412991"/>
+        <rect width="20" height="20" fill="url(#codex-badge-s)"/>
+      </g>
+      <svg x="3" y="3" width="14" height="14" viewBox="118.6 120.8 484.1 479.8">
+        <path fill="#fff" d="M304.2 295.4V249.8C304.2 246 305.7 243.1 309 241.2L400.7 188.4C413.2 181.2 428 177.9 443.4 177.9C501 177.9 537.4 222.5 537.4 270C537.4 273.3 537.4 277.2 537 281L442 225.4C436.2 222 430.4 222 424.7 225.4L304.2 295.4ZM518.2 472.9V364C518.2 357.3 515.4 352.5 509.6 349.1L389.2 279.1L428.5 256.5C431.9 254.6 434.8 254.6 438.1 256.5L529.8 309.3C556.2 324.7 573.9 357.3 573.9 389C573.9 425.4 552.3 459 518.2 472.9V472.9ZM275.9 377L236.6 354C233.2 352 231.8 349.2 231.8 345.3V239.8C231.8 188.4 271.1 149.5 324.4 149.5C344.6 149.5 363.3 156.3 379.1 168.3L284.6 223C278.8 226.3 275.9 231.1 275.9 237.8V377L275.9 377ZM360.6 425.9L304.2 394.3V327.1L360.6 295.4L417 327.1V394.3L360.6 425.9ZM396.9 571.8C376.7 571.8 358 565.1 342.2 553.1L436.7 498.4C442.4 495 445.3 490.2 445.3 483.5V344.4L485.1 367.4C488.5 369.3 489.9 372.2 489.9 376V481.6C489.9 532.9 450.1 571.8 396.9 571.8V571.8ZM283.1 464.8L191.5 412C165.1 396.7 147.3 364 147.3 332.4C147.3 295.4 169.4 262.3 203.5 248.4V357.8C203.5 364.5 206.4 369.3 212.1 372.7L332.1 442.2L292.7 464.8C289.4 466.7 286.5 466.7 283.1 464.8ZM277.9 543.5C223.6 543.5 183.8 502.7 183.8 452.3C183.8 448.5 184.3 444.6 184.8 440.8L279.3 495.5C285.1 498.9 290.8 498.9 296.6 495.5L417 425.9V471.5C417 475.3 415.6 478.2 412.2 480.1L320.6 532.9C308.1 540.1 293.2 543.5 277.9 543.5H277.9ZM396.9 600.6C454.9 600.6 503.4 559.3 514.4 504.6C568.1 490.7 602.7 440.3 602.7 389C602.7 355.4 588.3 322.8 562.4 299.2C564.8 289.2 566.2 279.1 566.2 269C566.2 200.4 510.6 149.1 446.3 149.1C433.3 149.1 420.8 151 408.4 155.3C386.8 134.2 357 120.8 324.4 120.8C266.3 120.8 217.9 162 206.8 216.7C153.1 230.6 118.6 281 118.6 332.4C118.6 365.9 132.9 398.6 158.9 422.1C156.5 432.2 155 442.2 155 452.3C155 520.9 210.7 572.3 275 572.3C287.9 572.3 300.4 570.3 312.9 566C334.5 587.1 364.2 600.6 396.9 600.6Z"/>
+      </svg>
+    </svg>
+    <circle cx="408" cy="204" r="4" fill="#412991"/>
+    <text x="420" y="210" class="sans" font-size="16" font-weight="600" fill="#09090B">Codex</text>
+    <text x="404" y="234" class="sans" font-size="13.5" fill="#52525B">后端 API · 安全 · 审查前端</text>
+    <text x="842" y="209" text-anchor="end" class="mono" font-size="12.5" fill="#52525B">GPT-6.2 Sol · high</text>
+    <text x="842" y="234" text-anchor="end" class="sans" font-size="12.5" fill="#71717A">按 codex-orchestrator 分级</text>
+  </g>
+
+  <!-- ROW 3: Grok (y=320) -->
+  <g>
+    <circle cx="368" cy="320" r="23" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <circle cx="368" cy="297" r="2.5" fill="#2563EB"/>
+    <!-- Official Grok SVG -->
+    <svg x="355" y="307" width="26" height="26" viewBox="0 0 24 24" fill="none">
+      <path fill="#050505" d="M6.23 1.56H17.77C20.34 1.56 22.44 3.66 22.44 6.23V17.77C22.44 20.34 20.34 22.44 17.77 22.44H6.23C3.66 22.44 1.56 20.34 1.56 17.77V6.23C1.56 3.66 3.66 1.56 6.23 1.56Z"/>
+      <path fill="#FFFFFF" fill-rule="evenodd" d="M20.16 3.72C20.16 3.72 20.41 3.51 20.21 3.84C20.02 4.18 19.25 5.27 18.97 5.8C18.68 6.33 18.57 6.76 18.46 7.11C18.36 7.45 18.34 7.66 18.32 7.92C18.29 8.19 18.23 8.13 18.3 8.74C18.36 9.35 18.67 10.91 18.72 11.67C18.77 12.44 18.69 12.94 18.59 13.47C18.49 14 18.28 14.54 18.11 14.94C17.95 15.33 17.75 15.65 17.58 15.92C17.41 16.18 17.31 16.33 17.09 16.57C16.87 16.81 16.59 17.13 16.24 17.41C15.89 17.68 15.36 18.04 14.94 18.26C14.51 18.47 14 18.62 13.63 18.73C13.26 18.83 12.97 18.85 12.65 18.88C12.33 18.9 12.07 18.92 11.67 18.87C11.28 18.82 10.58 18.67 10.21 18.57C9.83 18.47 9.67 18.38 9.39 18.24C9.11 18.1 8.63 17.82 8.49 17.71C8.34 17.6 8.47 17.58 8.49 17.55C8.5 17.51 8.27 17.63 8.57 17.49C8.88 17.35 9.94 16.75 10.37 16.66C10.79 16.57 10.92 16.87 11.18 16.93C11.45 16.99 11.71 17.01 12 17.02C12.29 17.03 12.69 17.01 12.98 16.97C13.27 16.93 13.48 16.9 13.79 16.76C14.11 16.63 14.6 16.38 14.94 16.13C15.27 15.89 15.61 15.51 15.83 15.26C16.05 15.01 16.16 14.82 16.29 14.61C16.41 14.4 16.5 14.3 16.6 13.96C16.71 13.61 16.89 12.89 16.94 12.49C17 12.09 16.96 11.8 16.93 11.51C16.91 11.22 16.84 10.92 16.78 10.7C16.72 10.47 16.66 10.25 16.57 10.11C16.48 9.96 16.35 9.86 16.24 9.81C16.14 9.77 15.99 9.8 15.92 9.82C15.84 9.84 16.6 9.28 15.75 9.93C14.9 10.58 11.54 13.18 10.7 13.83C9.85 14.48 10.53 13.91 10.53 13.91C10.53 13.91 8.93 15.45 10.49 13.79C12.06 12.14 20.16 3.72 20.16 3.72Z M11.02 5.3C11.5 5.21 12.04 5.2 12.49 5.22C12.94 5.23 13.37 5.3 13.79 5.41C14.22 5.52 14.76 5.74 15.1 5.91C15.44 6.08 15.91 6.45 15.91 6.45C15.91 6.45 14.7 7.27 14.12 7.37C13.54 7.46 12.86 7.06 12.33 7.04C11.8 7.02 11.28 7.12 10.86 7.23C10.43 7.35 10.07 7.53 9.72 7.75C9.37 7.97 8.95 8.33 8.7 8.57C8.45 8.81 8.36 8.96 8.19 9.23C8.03 9.49 7.82 9.89 7.69 10.21C7.56 10.52 7.46 10.89 7.4 11.18C7.35 11.48 7.34 11.73 7.33 12C7.33 12.27 7.33 12.55 7.37 12.82C7.4 13.08 7.45 13.34 7.55 13.63C7.66 13.92 7.83 14.32 8.01 14.61C8.19 14.9 8.55 15.27 8.65 15.43C8.75 15.58 9.42 14.84 8.63 15.59C7.85 16.34 4.65 19.34 3.84 20.05C3.04 20.77 3.68 19.99 3.68 19.99C3.68 19.99 5.15 18.35 5.53 17.87C5.91 17.4 5.91 17.27 6.02 17.06C6.13 16.84 6.15 16.75 6.2 16.57C6.25 16.38 6.31 16.1 6.33 15.92C6.34 15.73 6.39 15.8 6.3 15.43C6.21 15.05 5.88 14.19 5.77 13.63C5.65 13.07 5.59 12.5 5.59 12C5.59 11.5 5.63 11.06 5.76 10.53C5.89 10 6.16 9.23 6.41 8.74C6.65 8.24 6.94 7.87 7.27 7.49C7.59 7.11 8.04 6.71 8.41 6.42C8.78 6.14 9.13 5.94 9.55 5.75C9.98 5.57 10.54 5.39 11.02 5.3Z"/>
+    </svg>
+    <circle cx="408" cy="308" r="4" fill="#0891B2"/>
+    <text x="420" y="314" class="sans" font-size="16" font-weight="600" fill="#09090B">Grok</text>
+    <text x="404" y="338" class="sans" font-size="13.5" fill="#52525B">外部文档 · 方案调研</text>
+    <text x="842" y="313" text-anchor="end" class="mono" font-size="12.5" fill="#52525B">Grok 4.7 · high</text>
+    <text x="842" y="338" text-anchor="end" class="sans" font-size="12.5" fill="#71717A">只读 · 禁降思考档</text>
+  </g>
+
+  <!-- ROW 4: Kimi Code (y=424) -->
+  <g>
+    <circle cx="368" cy="424" r="23" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <circle cx="368" cy="401" r="2.5" fill="#2563EB"/>
+    <!-- Official Kimi Code SVG -->
+    <svg x="355" y="411" width="26" height="26" viewBox="-3 -3 46 46" fill="none">
+      <rect width="40" height="40" rx="10" fill="#000000"/>
+      <path d="M31.6957 7.11414C32.8305 7.11414 33.7505 8.0341 33.7505 9.16893V9.16893C33.7505 10.3038 32.8305 11.2237 31.6957 11.2237L29.8826 11.2237C29.7491 11.2237 29.6409 11.1155 29.6409 10.982L29.6409 9.16893C29.6409 8.0341 30.5609 7.11414 31.6957 7.11414Z" fill="#1783FF"/>
+      <path d="M20.1757 19.0798L27.9302 11.3864C28.0761 11.2413 27.9939 10.9498 27.8056 10.9498H23.633C23.5877 10.9498 23.5438 10.9683 23.5084 11.0038L15.1533 19.2911C15.023 19.4192 14.8304 19.305 14.8304 19.0998V11.1951C14.8304 11.0593 14.7411 10.9498 14.6321 10.9498H11.7569C11.6478 10.9498 11.5586 11.0593 11.5586 11.1951V28.2387C11.5586 28.3745 11.6478 28.484 11.7569 28.484H14.6321C14.7411 28.484 14.8304 28.3745 14.8304 28.2387V24.7661C14.8304 24.6921 14.8573 24.6211 14.904 24.5748L17.4945 22.0047C17.5568 21.943 17.6432 21.9337 17.7126 21.98L24.6414 27.0786C25.7759 27.8423 27.0436 28.3112 28.331 28.4501C28.4458 28.4624 28.5449 28.3483 28.5449 28.2048V24.9343C28.5449 24.8093 28.4698 24.7075 28.3693 24.6921C27.6115 24.5733 26.8722 24.2802 26.2037 23.8297L20.2054 19.487C20.0808 19.4037 20.0652 19.1893 20.1757 19.0798Z" fill="#FFFFFF"/>
+    </svg>
+    <circle cx="408" cy="412" r="4" fill="#1783FF"/>
+    <text x="420" y="418" class="sans" font-size="16" font-weight="600" fill="#09090B">Kimi Code</text>
+    <text x="404" y="442" class="sans" font-size="13.5" fill="#52525B">长仓梳理 · 旁路业务</text>
+    <text x="842" y="417" text-anchor="end" class="mono" font-size="12.5" fill="#52525B">Kimi K3.1 Pro · high</text>
+    <text x="842" y="442" text-anchor="end" class="sans" font-size="12.5" fill="#71717A">无审查 · 禁降思考档</text>
+  </g>
+
+  <!-- ROW 5: Hermes / DeepSeek V4.1 Flash (y=528) -->
+  <g>
+    <circle cx="368" cy="528" r="23" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1.2"/>
+    <circle cx="368" cy="505" r="2.5" fill="#2563EB"/>
+    <!-- Official DeepSeek SVG -->
+    <svg x="355" y="515" width="26" height="26" viewBox="-0.35 -3.41 23.86 23.86">
+      <path fill="#4D6BFE" d="M22.9168 1.43018C22.6713 1.31018 22.5658 1.53918 22.4223 1.65519C22.3733 1.69269 22.3318 1.74169 22.2903 1.78669C21.9317 2.1697 21.5127 2.42121 20.9657 2.39121C20.1657 2.34621 19.4827 2.59771 18.8787 3.20973C18.7502 2.45521 18.3236 2.0047 17.6746 1.71569C17.3351 1.56568 16.9916 1.41518 16.7536 1.08867C16.5876 0.856163 16.5421 0.597155 16.4591 0.341647C16.4061 0.187643 16.3536 0.0301382 16.1761 0.00363739C15.9836 -0.0263635 15.9081 0.135141 15.8326 0.270145C15.5306 0.822162 15.4136 1.43018 15.4251 2.0462C15.4516 3.43174 16.0366 4.53527 17.1991 5.3203C17.3311 5.4103 17.3651 5.5003 17.3236 5.63181C17.2441 5.90231 17.1501 6.16482 17.0671 6.43533C17.0141 6.60784 16.9351 6.64584 16.7501 6.57033C16.1121 6.30383 15.5611 5.90931 15.074 5.4328C14.2475 4.63328 13.5 3.75075 12.568 3.05973C12.349 2.89822 12.13 2.74822 11.9034 2.60522C10.9524 1.68169 12.028 0.923165 12.277 0.833162C12.5375 0.739159 12.3675 0.41615 11.5259 0.42015C10.6844 0.42365 9.91439 0.705658 8.93286 1.08117C8.78935 1.13767 8.63835 1.17867 8.48384 1.21267C7.59332 1.04367 6.66829 1.00617 5.70226 1.11517C3.88321 1.31768 2.43016 2.1777 1.36213 3.64575C0.0790928 5.4103 -0.222916 7.41536 0.146595 9.50642C0.535106 11.7105 1.66014 13.535 3.38869 14.9616C5.18125 16.4406 7.24581 17.1657 9.60138 17.0266C11.0319 16.9441 12.6245 16.7526 14.421 15.2321C14.874 15.4576 15.3496 15.5476 16.1381 15.6151C16.7456 15.6716 17.3306 15.5851 17.7836 15.4911C18.4931 15.3411 18.4441 14.6841 18.1876 14.5636C16.1081 13.595 16.5646 13.9891 16.1496 13.67C17.2061 12.42 18.8202 10.1979 19.3182 7.17235C19.3672 6.83834 19.4297 6.36783 19.4222 6.09732C19.4182 5.93231 19.4562 5.86831 19.6447 5.84931C20.1657 5.78931 20.6712 5.64681 21.1357 5.3913C22.4833 4.65528 23.0268 3.44624 23.1548 1.9972C23.1738 1.77569 23.1508 1.54668 22.9168 1.43018ZM11.1749 14.4736C9.15936 12.889 8.18184 12.3675 7.77832 12.39C7.40081 12.4125 7.46881 12.8445 7.55182 13.126C7.63882 13.404 7.75182 13.5955 7.91033 13.8396C8.01983 14.0011 8.09533 14.2411 7.80083 14.4216C7.15181 14.8231 6.02327 14.2866 5.97027 14.2601C4.65673 13.4865 3.5587 12.4655 2.78467 11.069C2.03715 9.72493 1.60314 8.28289 1.53164 6.74384C1.51264 6.37233 1.62214 6.24082 1.99215 6.17332C2.47916 6.08332 2.98118 6.06432 3.46769 6.13582C5.52476 6.43633 7.27581 7.35586 8.74385 8.8129C9.58188 9.64243 10.2159 10.634 10.8689 11.6025C11.5634 12.631 12.3105 13.611 13.262 14.4146C13.598 14.6961 13.866 14.9101 14.1225 15.0681C13.349 15.1546 12.058 15.1731 11.1749 14.4746L11.1749 14.4736ZM12.141 8.25988C12.141 8.09488 12.273 7.96338 12.439 7.96338C12.4765 7.96338 12.5105 7.97088 12.541 7.98188C12.5825 7.99688 12.6205 8.01938 12.6505 8.05338C12.7035 8.10588 12.7335 8.18088 12.7335 8.25988C12.7335 8.42489 12.6015 8.55639 12.4355 8.55639C12.2695 8.55639 12.141 8.42489 12.141 8.25988ZM15.1415 9.79893C14.949 9.87793 14.7565 9.94544 14.5715 9.95294C14.2845 9.96794 13.9715 9.85143 13.8015 9.70893C13.5375 9.48742 13.3485 9.36342 13.2695 8.97691C13.2355 8.8119 13.2545 8.55639 13.2845 8.40989C13.3525 8.09438 13.277 7.89187 13.0545 7.70787C12.8735 7.55786 12.643 7.51636 12.39 7.51636C12.2955 7.51636 12.209 7.47486 12.1445 7.44136C12.039 7.38886 11.9519 7.25735 12.035 7.09585C12.0615 7.04335 12.19 6.91584 12.22 6.89334C12.5635 6.69784 12.9595 6.76184 13.326 6.90834C13.6655 7.04735 13.9225 7.30236 14.292 7.66287C14.6695 8.09838 14.7375 8.21838 14.9525 8.54539C15.1225 8.8009 15.277 9.06341 15.3831 9.36392C15.4471 9.55142 15.3641 9.70493 15.1415 9.79893Z"/>
+    </svg>
+    <circle cx="408" cy="516" r="4" fill="#4D6BFE"/>
+    <text x="420" y="522" class="sans" font-size="16" font-weight="600" fill="#09090B">Hermes</text>
+    <text x="404" y="546" class="sans" font-size="13.5" fill="#52525B">批量补测 · 洗日志脚本</text>
+    <text x="842" y="521" text-anchor="end" class="mono" font-size="12.5" fill="#52525B">DeepSeek V4.1 Flash · high</text>
+    <text x="842" y="546" text-anchor="end" class="sans" font-size="12.5" fill="#71717A">禁写文档 · 禁降思考档</text>
+  </g>
+
+  <!-- Right Column Separator -->
+  <line x1="958" y1="90" x2="958" y2="562" stroke="#F0F0F2" stroke-width="1"/>
+
+  <!-- Right Column: Cross-Review & Merge Back -->
+  <g>
+    <text x="978" y="132" class="sans" font-size="20" font-weight="600" fill="#09090B">回到主会话</text>
+    <text x="978" y="158" class="sans" font-size="13.5" fill="#71717A">交叉审查 · 亲审 diff · 集成</text>
+
+    <!-- Item 1: FE -> Codex -->
+    <circle cx="984" cy="212" r="4.2" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+    <text x="998" y="217" class="sans" font-size="14.5" font-weight="500" fill="#52525B">前端代码 → Codex 审查</text>
+    <text x="998" y="241" class="sans" font-size="12.5" fill="#A1A1AA">GPT-6.2 Sol · 只读验契约</text>
+    <text x="1284" y="217" text-anchor="end" class="sans" font-size="12.5" fill="#A1A1AA">交叉审查</text>
+
+    <!-- Item 2: BE -> Claude -->
+    <circle cx="984" cy="294" r="4.2" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+    <text x="998" y="299" class="sans" font-size="14.5" font-weight="500" fill="#52525B">后端代码 → Claude 审查</text>
+    <text x="998" y="323" class="sans" font-size="12.5" fill="#A1A1AA">Claude Opus 5.5 · 只读验安全</text>
+    <text x="1284" y="299" text-anchor="end" class="sans" font-size="12.5" fill="#A1A1AA">交叉审查</text>
+
+    <!-- Item 3: Kimi / Hermes -> Opposite Side -->
+    <circle cx="984" cy="376" r="4.2" fill="#FFFFFF" stroke="#A1A1AA" stroke-width="1.5"/>
+    <text x="998" y="381" class="sans" font-size="14.5" font-weight="500" fill="#52525B">旁路/批处理 → 对侧互审</text>
+    <text x="998" y="405" class="sans" font-size="12.5" fill="#A1A1AA">Kimi 不承担任何审查任务</text>
+    <text x="1284" y="381" text-anchor="end" class="sans" font-size="12.5" fill="#A1A1AA">按归属互审</text>
+
+    <!-- Item 4: Lead Final Check & Merge -->
+    <circle cx="984" cy="458" r="4.2" fill="#2563EB"/>
+    <text x="998" y="463" class="sans" font-size="14.5" font-weight="600" fill="#09090B">亲审 diff · 合并 · 亲写文档</text>
+    <text x="998" y="487" class="sans" font-size="12.5" fill="#71717A">Antigravity Neon · high</text>
+    <text x="1284" y="463" text-anchor="end" class="sans" font-size="12.5" fill="#2563EB">集成汇报</text>
+  </g>
+</svg>
